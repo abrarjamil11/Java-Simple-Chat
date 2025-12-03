@@ -32,14 +32,7 @@ Receives reply
 Closes connection
 
 🗂 Project Structure
-/chat-app
- ├── src
- │   └── com
- │       └── mycompany
- │            └── chat
- │                ├── SimpleServer.java
- │                └── SimpleClient.java
- └── README.md.
+/chat -> src -> com -> mycompany -> chat -> SimpleServer.java -> SimpleClient.java
  
 🚀 How to Run
 
