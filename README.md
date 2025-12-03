@@ -58,3 +58,22 @@ Server terminal will show:
 
 Client connected!
 Client says: Hello Server!
+
+.
+
+📌 Chat with your friend
+
+1️⃣ Download this github file in both pc and unzip it
+
+2️⃣ Connect both pc with the same network or local network (LAN)
+
+3️⃣ Open server: com.mycompany.chat.SimpleServer in your pc and runin terminal
+
+4️⃣ Open client: com.mycompany.chat.SimpleClient
+
+5️⃣ Socket socket = new Socket("**IP address of server pc**", 5000);
+
+6️⃣ Run the client in terminal
+
+Server terminal will show: Client connected!
+Client says: Hello Server!
